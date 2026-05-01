@@ -11,7 +11,7 @@ import OSLog
 import Sentry
 import Types
 
-let logger = Logger(subsystem: "chat.stoat.app", category: "settingsStore")
+let logger = Logger(subsystem: "com.fortunaone.app", category: "settingsStore")
 
 
 // MARK: - Discardable caches

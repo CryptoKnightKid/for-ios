@@ -32,7 +32,7 @@ struct HTTPClient {
         self.baseURL = baseURL
         self.apiInfo = nil
         self.session = Alamofire.Session()
-        self.logger = Logger(subsystem: "chat.stoat.app", category: "http")
+        self.logger = Logger(subsystem: "com.fortunaone.app", category: "http")
     }
 
     func innerReq<

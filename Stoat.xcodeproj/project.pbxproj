@@ -350,7 +350,7 @@
 		17F555262AFC229900958F2F /* ServerSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerSettings.swift; sourceTree = "<group>"; };
 		17F8B7082C7983730065F1DE /* CreateServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateServer.swift; sourceTree = "<group>"; };
 		17F9D7622C9208B500D0BB6F /* MessageReactionsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageReactionsSheet.swift; sourceTree = "<group>"; };
-		D49B704F29C4D3FE009494A5 /* Stoat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Stoat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D49B704F29C4D3FE009494A5 /* Fortuna One.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Fortuna One.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D49B705229C4D3FE009494A5 /* StoatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoatApp.swift; sourceTree = "<group>"; };
 		D49B705629C4D3FE009494A5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D49B705929C4D3FE009494A5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -776,7 +776,7 @@
 		D49B705029C4D3FE009494A5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D49B704F29C4D3FE009494A5 /* Stoat.app */,
+				D49B704F29C4D3FE009494A5 /* Fortuna One.app */,
 				17DE7DB22BFAEC3F00C99188 /* Types.framework */,
 				175465CA2C42147B0076B393 /* NotificationService.appex */,
 			);
@@ -890,7 +890,7 @@
 			fileSystemSynchronizedGroups = (
 				17945C802DFDB14C00BCD397 /* ChannelWebhooks */,
 			);
-			name = Stoat;
+			name = "Fortuna One";
 			packageProductDependencies = (
 				DA99EC5229D6148200419FDA /* Alamofire */,
 				DAAA4BF329F2274A00F41E52 /* Collections */,
@@ -917,8 +917,8 @@
 				177A6B222D46F4340052B031 /* LiveKit */,
 				177A6B2C2D472D7E0052B031 /* LiveKitComponents */,
 			);
-			productName = Stoat;
-			productReference = D49B704F29C4D3FE009494A5 /* Stoat.app */;
+			productName = "Fortuna One";
+			productReference = D49B704F29C4D3FE009494A5 /* Fortuna One.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -1258,7 +1258,7 @@
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = chat.stoat.app.notifications;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fortunaone.app.notifications;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development chat.stoat.app.notifications";
@@ -1299,7 +1299,7 @@
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = chat.stoat.app.notifications;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fortunaone.app.notifications;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development chat.stoat.app.notifications";
@@ -1568,7 +1568,7 @@
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Stoat/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Stoat;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fortuna One";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
 				INFOPLIST_KEY_NSCameraUsageDescription = "To communicate with other users in voice channels";
@@ -1588,10 +1588,10 @@
 				NEW_SETTING = "";
 				NEW_SETTING1 = "";
 				ON_DEMAND_RESOURCES_INITIAL_INSTALL_TAGS = Resources;
-				PRODUCT_BUNDLE_IDENTIFIER = chat.stoat.app;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.fortunaone.app;
+				PRODUCT_NAME = "Fortuna One";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development chat.stoat.app";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development com.fortunaone.app";
 				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "match Development chat.revolt.app macos";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
@@ -1630,7 +1630,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Stoat/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Stoat;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fortuna One";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
 				INFOPLIST_KEY_NSCameraUsageDescription = "To communicate with other users in voice channels";
@@ -1650,10 +1650,10 @@
 				NEW_SETTING = "";
 				NEW_SETTING1 = "";
 				ON_DEMAND_RESOURCES_INITIAL_INSTALL_TAGS = Resources;
-				PRODUCT_BUNDLE_IDENTIFIER = chat.stoat.app;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.fortunaone.app;
+				PRODUCT_NAME = "Fortuna One";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development chat.stoat.app";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development com.fortunaone.app";
 				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "match Development chat.revolt.app macos";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;

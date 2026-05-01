@@ -8,10 +8,10 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>chat.stoat.app</string>
+			<string>com.fortunaone.app</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>stoatchat</string>
+				<string>fortunaone</string>
 			</array>
 		</dict>
 	</array>
@@ -23,13 +23,13 @@
 	<key>NSUserActivityTypes</key>
 	<array>
 		<string>INSendMessageIntent</string>
-		<string>chat.stoat.app.voice-call</string>
-		<string>chat.stoat.app.channel-navigation</string>
+		<string>com.fortunaone.app.voice-call</string>
+		<string>com.fortunaone.app.channel-navigation</string>
 	</array>
 	<key>RTCAppGroupIdentifier</key>
-	<string>group.chat.stoat.app</string>
+	<string>group.com.fortunaone.app</string>
 	<key>RTCScreenSharingExtension</key>
-	<string>chat.stoat.app.BroadcastExtension</string>
+	<string>com.fortunaone.app.BroadcastExtension</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>fetch</string>
